@@ -1,0 +1,11 @@
+{
+  "name": "flatinbox",
+  "description": "Search and read your FlatInbox business email and attachments, and draft replies to check before they're sent.",
+  "version": "1.0.0",
+  "author": { "name": "FlatInbox", "email": "support@flatinbox.com" },
+  "homepage": "https://flatinbox.com/help/ai-assistants",
+  "repository": "https://github.com/flatinbox/flatinbox-mcp",
+  "license": "MIT",
+  "keywords": ["email", "business email", "inbox", "mcp", "drafts"],
+  "logo": "assets/logo.svg"
+}
